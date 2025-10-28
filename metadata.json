@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Metadata Generator",
+  "description": "A tool to upload an image and automatically generate search-engine-optimized metadata including Alt Text, SEO Title, Caption, and Description using AI.",
+  "requestFramePermissions": []
+}
